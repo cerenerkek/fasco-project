@@ -1,0 +1,462 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: #8a8a8a;
+  background: #ffffff;
+  font-size: 16px;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Volkhov", serif;
+  color: #484848;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+}
+/*AU-8 CEREN ERKEK START */
+/* Genel container */
+.deals-container {
+  height: 782px;
+  width: 1440px;
+<<<<<<< HEAD
+  margin: 0 auto;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px; 
+  background: linear-gradient(180deg, #FFFFFF 0%, #FAFAFA 100%);
+=======
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
+>>>>>>> 4c81849b72b52a454516055f864613448b6172f7
+  padding: 120px 0 120px 120px;
+  box-sizing: border-box;
+}
+
+.deals-left {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  height: 582px;
+}
+.deals-header {
+  width: 444px;
+  height: 253px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.deals-title {
+  width: 444px;
+  height: 59px;
+  font-family: "Volkhov", serif;
+  font-weight: 400;
+  font-size: 46px;
+  line-height: 100%;
+  color: #484848;
+  margin: 0;
+}
+.deals-description {
+  width: 444px;
+  height: 78px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: #8a8a8a;
+  margin: 0;
+}
+
+.deals-button {
+  width: 207px;
+  height: 56px;
+  border-radius: 10px;
+  background: #000000;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 100%;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.deals-button:hover {
+  background: #333333;
+}
+
+.timer-section {
+  width: 394px;
+  height: 177px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.timer-title {
+  width: 394px;
+  height: 42px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 100%;
+  color: #484848;
+  margin: 0;
+}
+.timer-boxes {
+  width: 394px;
+  height: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+.timer-box {
+  width: 76px;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+.time-value {
+  width: 76px;
+  height: 76px;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0px 4px 14px 1px #00000029;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Digital Numbers", monospace;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 100%;
+  color: #484848;
+}
+.time-label {
+  width: 76px;
+  height: 29px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 120%;
+  text-align: center;
+  color: #484848;
+}
+
+.deals-right {
+  width: 602px;
+  height: 582px;
+  display: flex;
+<<<<<<< HEAD
+=======
+
+>>>>>>> 4c81849b72b52a454516055f864613448b6172f7
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  gap: 24px;
+}
+
+.slider-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  height: 100%;
+}
+.main-slide {
+  width: 353px;
+  height: 582px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.main-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sale-info {
+  position: absolute;
+  bottom: 26px;
+  left: 26px;
+  background: #fff;
+  padding: 34px 50px;
+  font-family: "Poppins", sans-serif;
+}
+
+.sale-info p {
+  font-size: 14px;
+  color: #484848;
+}
+
+.sale-info h3 {
+  font-size: 22px;
+}
+.side-slides {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  flex-shrink: 0;
+  height: 582px;
+  align-items: flex-start;
+}
+
+.side-slides img {
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.side-slides img:nth-child(1) {
+  width: 329px;
+  height: 486px;
+}
+
+.side-slides img:nth-child(2) {
+  width: 372px;
+  height: 486px;
+}
+
+.slider-controls {
+width: 112px; 
+height: 48px; 
+display: flex; 
+align-items: center; 
+justify-content: space-between; 
+margin: 0 auto; 
+gap: 16px; 
+padding-top: 528px;
+}
+
+.slider-btn {
+  width: 48px;
+  height: 48px;
+  background: #fff;
+  border: #b6b6b6;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slider-btn:hover {
+  background: #f0f0f0;
+}
+.slider-btn.next-btn {
+  box-shadow: 0px 4px 14px 1px #1f1e1e29;
+}
+.slider-btn.prev-btn {
+  box-shadow: 0px 4px 14px 1px #1f1e1e29;
+}
+
+.slider-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #b6b6b6;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.dot.active {
+  width: 14px;
+  height: 14px;
+  background: #000;
+<<<<<<< HEAD
+  border-radius: 50px;
+  outline-offset: 4px;
+  outline-width: 1px;
+  outline-style: solid;
+  outline-color: #8A8A8A;
+
+  
+=======
+  outline-color: #b6b6b6;
+  outline-style: solid;
+  transition: all 0.3s ease;
+  outline-offset: 4px;
+  outline-width: 1px;
+>>>>>>> 4c81849b72b52a454516055f864613448b6172f7
+}
+@media (max-width: 768px) {
+  .deals-container {
+    flex-direction: column;
+    align-items: center;
+<<<<<<< HEAD
+    height: auto;             
+    padding: 40px 20px;
+    gap: 20px;   
+    width: 100%;  
+              
+=======
+    height: auto;
+    padding: 40px 20px;
+    gap: 20px;
+    width: 100%;
+>>>>>>> 4c81849b72b52a454516055f864613448b6172f7
+  }
+
+  .deals-left,
+  .deals-right {
+<<<<<<< HEAD
+    width: 100%;      
+    height: auto;  
+    min-width: 400px;
+
+=======
+    width: 100%;
+    min-width: 400px;
+    height: auto;
+  }
+  .deals-right {
+    position: relative;
+    width: 100%;
+    overflow-x: hidden;
+  }
+  .slider-dots {
+    position: absolute;
+    bottom: -40px;
+    right: -80px;
+  }
+  .slider-controls {
+    position: absolute;
+    bottom: -30px;
+    left: 0;
+  }
+  .side-slides img {
+    height: 100%;
+  }
+  .side-slides img:nth-child(1) {
+    height: 100%;
+  }
+
+  .side-slides img:nth-child(2) {
+    height: 100%;
+  }
+  .deals-header,
+  .timer-section,
+  .slider-wrapper {
+    width: 100%;
+    height: auto;
+>>>>>>> 4c81849b72b52a454516055f864613448b6172f7
+  }
+  .deals-right{
+    position: relative;
+    width: 100%;
+    
+  }
+  .slider-dots{
+    position:absolute;
+    bottom: -40px;;
+    right: -80px;
+  }
+  .slider-controls{
+    position: absolute;
+    bottom: -30px;;
+    left:0;
+  }
+  .side-slides img:nth-child(1) {
+    height: 100%;
+}
+
+.side-slides img:nth-child(2) {
+  height: 100%;
+}
+.side-slides img {
+height: 100%;
+}
+
+.deals-header,
+.timer-section,
+.slider-wrapper {
+    width: 100%;
+    height: auto;
+ 
+  }
+
+
+    .deals-title {
+    font-size: 32px;
+  }
+
+  .deals-description {
+    font-size: 14px; 
+    line-height: 22px;
+  }
+
+  .timer-title {
+    font-size: 22px; 
+  }
+
+  .time-value {
+    font-size: 24px;
+  }
+
+  .time-label {
+    font-size: 18px; 
+  }
+
+  .sale-info p {
+    font-size: 12px; 
+  }
+
+  .sale-info h3 {
+    font-size: 18px; 
+  }
+
+  .deals-button {
+    font-size: 14px;
+    width: 180px;
+    height: 50px;
+  }
+
+}
+
+
+/*AU-8 CEREN ERKEK END */
